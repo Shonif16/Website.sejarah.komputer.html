@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Komputer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f2f5;
+            color: #333;
+        }
+
+        /* HERO SECTION */
+        header {
+            height: 60vh;
+            background: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+        }
+
+        header .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            animation: fadeDown 1.2s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            animation: fadeUp 1.2s ease-in-out;
+        }
+
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #1a73e8;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            text-align: center;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTENT */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 15px;
+            border-left: 5px solid #1a73e8;
+            padding-left: 10px;
+        }
+
+        section {
+            margin-bottom: 50px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            animation: fadeSection 1s ease;
+        }
+
+        @keyframes fadeSection {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .timeline {
+            border-left: 3px solid #1a73e8;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h3 {
+            margin-bottom: 8px;
+        }
+
+        /* TOKOH */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: #1a73e8;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="content">
+        <h1>Sejarah Komputer</h1>
+        <p>Perjalanan Teknologi Komputasi dari Masa ke Masa</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#awal">Awal Perkembangan</a>
+    <a href="#generasi">Generasi Komputer</a>
+    <a href="#tokoh">Tokoh Penting</a>
+</nav>
+
+<div class="container">
+
+    <!-- Bagian 1 -->
+    <section id="awal">
+        <h2>Awal Perkembangan Komputer</h2>
+        <p>Perjalanan komputer dimulai dari alat hitung sederhana hingga menjadi mesin canggih seperti sekarang.</p>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Abacus (3000 SM)</h3>
+                <p>Alat hitung pertama yang digunakan manusia untuk perhitungan aritmetika.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Analytical Engine (1837)</h3>
+                <p>Dirancang oleh Charles Babbage, menjadi konsep komputer pertama dengan unit kontrol dan memori.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Mesin Turing (1936)</h3>
+                <p>Alan Turing memperkenalkan konsep dasar komputasi modern dan algoritma.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian 2 -->
+    <section id="generasi">
+        <h2>Generasi Komputer</h2>
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>Generasi Pertama (1940–1956)</h3>
+                <p>Menggunakan tabung vakum. Contoh: ENIAC, UNIVAC I.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Generasi Kedua (1956–1963)</h3>
+                <p>Menggunakan transistor, lebih cepat dan hemat energi.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Generasi Ketiga (1964–1971)</h3>
+                <p>Menggunakan IC (Integrated Circuit), ukuran lebih kecil.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Generasi Keempat (1971–sekarang)</h3>
+                <p>Penggunaan mikroprosesor. Muncul komputer pribadi (PC).</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Generasi Kelima (Masa Depan)</h3>
+                <p>Diperkuat AI, komputasi kuantum, machine learning, otomatisasi.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bagian 3 -->
+    <section id="tokoh">
+        <h2>Tokoh-Tokoh Penting dalam Sejarah Komputer</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Charles_Babbage_-_1860.jpg">
+                <h3>Charles Babbage</h3>
+                <p>Bapak komputer modern.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_Lovelace_portrait.jpg">
+                <h3>Ada Lovelace</h3>
+                <p>Programmer pertama di dunia.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg">
+                <h3>Alan Turing</h3>
+                <p>Pelopor kecerdasan buatan dan komputasi modern.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/JohnvonNeumann-LosAlamos.gif">
+                <h3>John von Neumann</h3>
+                <p>Pencetus arsitektur komputer yang masih digunakan saat ini.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    &copy; 2025 Sejarah Komputer 
+</footer>
+
+</body>
+</html>
